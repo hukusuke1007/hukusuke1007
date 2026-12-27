@@ -2,7 +2,23 @@
 
 <a href="https://neverjp.com#gh-dark-mode-only"><img width="40%" src="./logo_wht.png#gh-dark-mode-only" /></a>
 
-**お仕事のご相談は[こちらまで](https://neverjp.com/contact/)**
+## Hi, I'm Shohei 👋
+
+Full-stack engineer and founder of [Never Inc.](https://neverjp.com) in Japan.
+I design and build AI agents, cloud infrastructure, and web and mobile apps.
+
+- **AI**: Multi-tenant agent platforms, MCP authorization, self-hosted LLM inference (vLLM)
+- **Cloud**: AWS, GCP, Firebase, Terraform
+- **Web / Backend**: TypeScript, Next.js, Node.js, Hono
+- **Mobile**: Flutter, Swift (SwiftUI), Kotlin
+
+### Highlights
+
+- Built a sauna review app on my own and grew it to 100,000 users with no ad spend
+- Won the Flutter + Firebase Award at the AI Agent Hackathon with Google Cloud
+- Created [flutter_app_template](https://github.com/hukusuke1007/flutter_app_template), a Flutter + Firebase starter kit
+
+For work inquiries, please [contact us](https://neverjp.com/contact/).
 
 # GitHub Stats
 ![GitHub Stats Card](https://github-readme-stats.vercel.app/api?username=hukusuke1007&show_icons=true&count_private=true)
